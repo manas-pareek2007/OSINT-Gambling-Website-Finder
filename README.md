@@ -132,7 +132,7 @@ gambling_osint/
 
 ```bash
 # 1. Clone the repository
-git clone https://manas-pareek2007/OSINT-Gambling-Website-Finder.git
+git clone https://github.com/manas-pareek2007/OSINT-Gambling-Website-Finder.git
 cd Gambling-Sites-OSINT
 
 # 2. (Recommended) Create a virtual environment
