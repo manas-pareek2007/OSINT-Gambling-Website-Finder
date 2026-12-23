@@ -1,4 +1,3 @@
-# OSINT-Gambling-Website-Finder
 # 🎰 Gambling OSINT — Cyber Threat Intelligence Automation Platform
 
 An end-to-end OSINT automation platform for discovering, analyzing, and reporting on online gambling websites targeting Indian users. Features a **web-based dashboard** with 4 analysis steps.
@@ -132,7 +131,7 @@ gambling_osint/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/manas-pareek2007/OSINT-Gambling-Website-Finder.git
+git clone https://github.com/harshitbadera/Gambling-Sites-OSINT.git
 cd Gambling-Sites-OSINT
 
 # 2. (Recommended) Create a virtual environment
